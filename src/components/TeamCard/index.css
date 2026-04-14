@@ -1,0 +1,48 @@
+/* Write your CSS here */
+
+.team-card {
+  width: 50%;
+  list-style-type: none;
+}
+
+.link {
+  background-color: #ffffff33;
+  height: 85%;
+  display: flex;
+  align-items: center;
+  border: 1px solid #ffffff;
+  padding: 12px 7px;
+  margin: 0 8px 24px 8px;
+  border-radius: 12px;
+  text-decoration: none;
+}
+
+.team-logo {
+  width: 45px;
+  height: 45px;
+}
+
+.team-name {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 12px;
+  margin-left: 5px;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .link {
+    padding: 12px 24px;
+    margin-left: 0 15px 30px 15px;
+  }
+
+  .team-logo {
+    width: 120px;
+    height: 120px;
+  }
+
+  .team-name {
+    font-size: 32px;
+    margin-left: 16px;
+  }
+}
